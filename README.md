@@ -40,3 +40,11 @@ AI-assisted cryptanalysis; post-quantum cryptography; harvest now decrypt later;
 ## Citation
 
 Kouatonou, Adjimon (2026). The Clock Moved: AI Found Weakness in Our Encryption, and Every Leader Must Move Now. Zenodo. https://doi.org/10.5281/zenodo.25172704
+
+## Read and follow
+
+- **LinkedIn Article:** https://www.linkedin.com/pulse/clock-moved-ai-found-weakness-our-encryption-every-must-kouatonou--5cjfc/
+- **Newsletter:** https://www.linkedin.com/pulse/research-paper-12-clock-moved-adjimon-kouatonou--b0h5c/
+- **Medium:** https://medium.com/@adjimonkouatonou/the-clock-moved-ai-found-weakness-in-our-encryption-and-every-leader-must-move-now-5ee978a65b41
+- **Research hub:** https://kadjimonn-cell.github.io/
+- **Google Scholar:** https://scholar.google.com/citations?user=yf0qPNsAAAAJ&hl=en
