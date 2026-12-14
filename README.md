@@ -46,5 +46,5 @@ Kouatonou, Adjimon (2026). The Clock Moved: AI Found Weakness in Our Encryption,
 - **LinkedIn Article:** https://www.linkedin.com/pulse/clock-moved-ai-found-weakness-our-encryption-every-must-kouatonou--5cjfc/
 - **Newsletter:** https://www.linkedin.com/pulse/research-paper-12-clock-moved-adjimon-kouatonou--b0h5c/
 - **Medium:** https://medium.com/@adjimonkouatonou/the-clock-moved-ai-found-weakness-in-our-encryption-and-every-leader-must-move-now-5ee978a65b41
-- **Research hub:** https://kadjimonn-cell.github.io/
+- **ResearchGate:** https://www.researchgate.net/publication/419246072_The_Clock_Moved_AI_Found_Weakness_in_Our_Encryption_and_Every_Leader_Must_Move_Now- **Research hub:** https://kadjimonn-cell.github.io/
 - **Google Scholar:** https://scholar.google.com/citations?user=yf0qPNsAAAAJ&hl=en
