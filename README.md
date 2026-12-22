@@ -28,8 +28,8 @@ This preprint examines AI-assisted cryptanalysis and harvest-now, decrypt-later 
 
 ## Read the paper
 
-- **DOI:** https://doi.org/10.5281/zenodo.25172704
-- **Zenodo record:** https://zenodo.org/records/25172704
+- **DOI:** https://doi.org/10.5281/zenodo.25428331
+- **Zenodo record:** https://zenodo.org/records/25428331
 
 ## Reproducible notebook
 
@@ -41,7 +41,7 @@ AI-assisted cryptanalysis; post-quantum cryptography; harvest now decrypt later;
 
 ## Citation
 
-Kouatonou, Adjimon (2026). The Clock Moved: AI Found Weakness in Our Encryption, and Every Leader Must Move Now. Zenodo. https://doi.org/10.5281/zenodo.25172704
+Kouatonou, Adjimon (2026). The Clock Moved: AI Found Weakness in Our Encryption, and Every Leader Must Move Now. Zenodo. https://doi.org/10.5281/zenodo.25428331
 
 ## Read and follow
 
